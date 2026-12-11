@@ -12,6 +12,7 @@ GNOME's design.
 | [gnome-clocks](https://github.com/atoll-os/gnome-clocks) | GNOME Clocks with alarms that wake a sleeping phone |
 | [priel](https://github.com/atoll-os/priel) | touch-first Adwaita widgets on GTK 4 and libadwaita |
 | [linux-fajita](https://github.com/atoll-os/linux-fajita) | mainline Linux for the OnePlus 6T, based on sdm845-mainline |
+| [linux-m7](https://github.com/atoll-os/linux-m7) | mainline Linux for the HTC One M7, based on the APQ8064 mainline tree: an early armhf port |
 | [atoll-archive](https://github.com/atoll-os/atoll-archive) | the apt and Flatpak archive, [on GitHub Pages](https://atoll-os.github.io/atoll-archive/) |
 
 Forks of GNOME apps are patch series on the upstream release, listed in each fork's `PATCHES.md`.
