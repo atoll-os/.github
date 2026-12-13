@@ -10,6 +10,9 @@ GNOME's design.
 | [atoll](https://github.com/atoll-os/atoll) | the OS: session, shell extension, packaging, image, tests |
 | [gnome-shell-mobile](https://github.com/atoll-os/gnome-shell-mobile) | GNOME Shell Mobile with Atoll's patches, each meant to go upstream |
 | [gnome-clocks](https://github.com/atoll-os/gnome-clocks) | GNOME Clocks with alarms that wake a sleeping phone |
+| [gnome-control-center](https://github.com/atoll-os/gnome-control-center) | GNOME Settings that changes the phone's PIN and unlocks the keyring with it |
+| [gnome-software](https://github.com/atoll-os/gnome-software) | GNOME Software on gnome-software-next, with Atoll's patches |
+| [gnome-initial-setup](https://github.com/atoll-os/gnome-initial-setup) | GNOME Initial Setup for a phone's first start: early work |
 | [priel](https://github.com/atoll-os/priel) | touch-first Adwaita widgets on GTK 4 and libadwaita |
 | [linux-fajita](https://github.com/atoll-os/linux-fajita) | mainline Linux for the OnePlus 6T, based on sdm845-mainline |
 | [linux-m7](https://github.com/atoll-os/linux-m7) | mainline Linux for the HTC One M7, based on the APQ8064 mainline tree: an early armhf port |
