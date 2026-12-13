@@ -20,4 +20,6 @@ GNOME's design.
 
 Forks of GNOME apps are patch series on the upstream release, listed in each fork's `PATCHES.md`.
 
-Atoll is early work: expect rough edges.
+Atoll is early work: expect rough edges. The first image for the 6T is
+[Atoll 0.2 Preview 1](https://github.com/atoll-os/atoll/releases/tag/image%2Ffajita%2F0.2.0-preview1), a pre-release;
+read its `INSTALL-fajita.txt` first, installing erases the phone.
